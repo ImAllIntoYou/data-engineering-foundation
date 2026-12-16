@@ -153,3 +153,25 @@ SELECT
 FROM children_categories 
 GROUP BY parent_category_id
 ORDER BY category_id
+
+
+
+-- Bonus 2.3
+WITH children_categories AS (
+	SELECT
+		ct.category_name,
+		ct.parent_category_id,
+		SUM(oi.unit_price - discount_amount) AS revenue
+	FROM core.order_items oi
+	JOIN core.products p ON oi.product_id = p.product_id
+	JOIN core.categories ct ON p.category_id = ct.category_id
+	GROUP BY ct.category_name, ct.parent_category_id
+)
+
+SELECT 
+	cc.parent_category_id, 
+	SUM(revenue) AS total
+FROM children_categories cc
+JOIN core.categories ct ON cc.category_name = ct.category_name
+GROUP BY cc.parent_category_id
+ORDER BY cc.parent_category_id
