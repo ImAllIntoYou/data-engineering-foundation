@@ -132,46 +132,31 @@ FROM core.orders
 WHERE status = 'completed'
 
 -- Bonus 2.2
-WITH children_categories AS (
-	SELECT
-		p.category_id,
-		ct.parent_category_id,
-		SUM(oi.unit_price - discount_amount) AS revenue
-	FROM core.order_items oi
-	JOIN core.products p ON oi.product_id = p.product_id
-	JOIN core.categories ct ON p.category_id = ct.category_id
-	GROUP BY p.category_id, ct.parent_category_id
+WITH order_category AS (
+	SELECT category_name, 
+			oi.quantity, 
+			oi.unit_price, 
+			oi.discount_amount,
+			o.status
+	FROM core.orders o
+	JOIN core.order_items oi ON oi.order_id=o.order_id
+	JOIN core.products p ON p.product_id=oi.product_id
+	JOIN core.categories c ON c.category_id=p.category_id
+), 
+revenue_per_category AS (
+	SELECT category_name,
+	       SUM(quantity * unit_price - discount_amount) AS revenue
+	FROM order_category	   
+	WHERE status = 'completed'
+	GROUP BY category_name
 )
-SELECT category_id, revenue 
-FROM children_categories
-
-UNION ALL
-
 SELECT 
-	parent_category_id AS category_id,
-	SUM(revenue) AS revenue	
-FROM children_categories 
-GROUP BY parent_category_id
-ORDER BY category_id
-
-
+	category_name,
+	ROUND(revenue / (SELECT SUM(revenue) FROM revenue_per_category) * 100.0, 1) AS percentage
+FROM revenue_per_category
+GROUP BY category_name, revenue
 
 -- Bonus 2.3
-WITH children_categories AS (
-	SELECT
-		ct.category_name,
-		ct.parent_category_id,
-		SUM(oi.unit_price - discount_amount) AS revenue
-	FROM core.order_items oi
-	JOIN core.products p ON oi.product_id = p.product_id
-	JOIN core.categories ct ON p.category_id = ct.category_id
-	GROUP BY ct.category_name, ct.parent_category_id
-)
 
-SELECT 
-	cc.parent_category_id, 
-	SUM(revenue) AS total
-FROM children_categories cc
-JOIN core.categories ct ON cc.category_name = ct.category_name
-GROUP BY cc.parent_category_id
-ORDER BY cc.parent_category_id
+
+
