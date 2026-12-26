@@ -1,0 +1,2 @@
+2026-12-26 18:26:37,523 | INFO | pipeline | Logger ready, log file: D:\DE Study\labs\ecommerce-data-project\logs\pipeline.log
+2026-12-26 18:26:37,529 | ERROR | pipeline | Read failed dataset=missing path=D:\DE Study\labs\ecommerce-data-project\data\missing.csv error=[Errno 2] No such file or directory: 'D:\\DE Study\\labs\\ecommerce-data-project\\data\\missing.csv'

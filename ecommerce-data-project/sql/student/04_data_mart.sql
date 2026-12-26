@@ -54,7 +54,7 @@ CREATE TABLE IF NOT EXISTS mart.Dim_Product (
     brand          VARCHAR(50),
     unit_price     NUMERIC(14,2) NOT NULL,        -- (comma was missing before the CONSTRAINT)
     start_date     DATE,                       -- when the product was first sold
-
+    is_current     BOOLEAN DEFAULT TRUE,
     CONSTRAINT chk_unit_price CHECK (unit_price >= 0)
 );
 

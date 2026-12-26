@@ -1,0 +1,161 @@
+Collecting pandas<3,>=2.2 (from -r requirements.txt (line 1))
+  Using cached pandas-2.3.3-cp311-cp311-win_amd64.whl.metadata (19 kB)
+Collecting requests<3,>=2.32 (from -r requirements.txt (line 2))
+  Using cached requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting SQLAlchemy<3,>=2.0 (from -r requirements.txt (line 3))
+  Using cached sqlalchemy-2.1.10-cp311-cp311-win_amd64.whl.metadata (9.9 kB)
+Collecting psycopg<4,>=3.2 (from psycopg[binary]<4,>=3.2->-r requirements.txt (line 4))
+  Using cached psycopg-3.3.11-py3-none-any.whl.metadata (4.3 kB)
+Collecting python-dotenv<2,>=1.0 (from -r requirements.txt (line 5))
+  Using cached python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+Collecting pytest<9,>=8 (from -r requirements.txt (line 6))
+  Using cached pytest-8.4.2-py3-none-any.whl.metadata (7.7 kB)
+Collecting fastapi<1,>=0.115 (from -r requirements.txt (line 7))
+  Using cached fastapi-0.168.4-py3-none-any.whl.metadata (27 kB)
+Collecting uvicorn<1,>=0.30 (from uvicorn[standard]<1,>=0.30->-r requirements.txt (line 8))
+  Using cached uvicorn-0.58.0-py3-none-any.whl.metadata (6.8 kB)
+Collecting numpy>=1.23.2 (from pandas<3,>=2.2->-r requirements.txt (line 1))
+  Using cached numpy-2.4.6-cp311-cp311-win_amd64.whl.metadata (6.6 kB)
+Collecting python-dateutil>=2.8.2 (from pandas<3,>=2.2->-r requirements.txt (line 1))
+  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting pytz>=2020.1 (from pandas<3,>=2.2->-r requirements.txt (line 1))
+  Using cached pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+Collecting tzdata>=2022.7 (from pandas<3,>=2.2->-r requirements.txt (line 1))
+  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting charset_normalizer<4,>=2 (from requests<3,>=2.32->-r requirements.txt (line 2))
+  Using cached charset_normalizer-3.5.3-cp311-cp311-win_amd64.whl.metadata (44 kB)
+Collecting idna<4,>=2.5 (from requests<3,>=2.32->-r requirements.txt (line 2))
+  Using cached idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+Collecting urllib3<3,>=1.26 (from requests<3,>=2.32->-r requirements.txt (line 2))
+  Using cached urllib3-2.8.1-py3-none-any.whl.metadata (6.9 kB)
+Collecting certifi>=2023.5.7 (from requests<3,>=2.32->-r requirements.txt (line 2))
+  Using cached certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+Collecting typing-extensions>=4.6.0 (from SQLAlchemy<3,>=2.0->-r requirements.txt (line 3))
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting colorama>=0.4 (from pytest<9,>=8->-r requirements.txt (line 6))
+  Using cached colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting iniconfig>=1 (from pytest<9,>=8->-r requirements.txt (line 6))
+  Using cached iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+Collecting packaging>=20 (from pytest<9,>=8->-r requirements.txt (line 6))
+  Using cached packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pluggy<2,>=1.5 (from pytest<9,>=8->-r requirements.txt (line 6))
+  Using cached pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+Collecting pygments>=2.7.2 (from pytest<9,>=8->-r requirements.txt (line 6))
+  Using cached pygments-2.21.1-py3-none-any.whl.metadata (2.5 kB)
+Collecting starlette>=1.6.0 (from fastapi<1,>=0.115->-r requirements.txt (line 7))
+  Using cached starlette-1.11.2-py3-none-any.whl.metadata (6.8 kB)
+Collecting anyio>=4.1.0 (from fastapi<1,>=0.115->-r requirements.txt (line 7))
+  Using cached anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+Collecting pydantic>=2.9.0 (from fastapi<1,>=0.115->-r requirements.txt (line 7))
+  Using cached pydantic-2.14.4-py3-none-any.whl.metadata (143 kB)
+Collecting typing-inspection>=0.4.2 (from fastapi<1,>=0.115->-r requirements.txt (line 7))
+  Using cached typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+Collecting annotated-doc>=0.0.2 (from fastapi<1,>=0.115->-r requirements.txt (line 7))
+  Using cached annotated_doc-0.0.7-py3-none-any.whl.metadata (6.4 kB)
+Collecting opentelemetry-api>=1.44.0 (from fastapi<1,>=0.115->-r requirements.txt (line 7))
+  Using cached opentelemetry_api-1.46.2-py3-none-any.whl.metadata (1.5 kB)
+Collecting click>=7.0 (from uvicorn<1,>=0.30->uvicorn[standard]<1,>=0.30->-r requirements.txt (line 8))
+  Using cached click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+Collecting h11>=0.8 (from uvicorn<1,>=0.30->uvicorn[standard]<1,>=0.30->-r requirements.txt (line 8))
+  Using cached h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting psycopg-binary==3.3.11 (from psycopg[binary]<4,>=3.2->-r requirements.txt (line 4))
+  Using cached psycopg_binary-3.3.11-cp311-cp311-win_amd64.whl.metadata (2.8 kB)
+Collecting httptools>=0.8.0 (from uvicorn[standard]<1,>=0.30->-r requirements.txt (line 8))
+  Using cached httptools-0.9.0-cp311-cp311-win_amd64.whl.metadata (3.7 kB)
+Collecting pyyaml>=5.1 (from uvicorn[standard]<1,>=0.30->-r requirements.txt (line 8))
+  Using cached pyyaml-6.0.5-cp311-cp311-win_amd64.whl.metadata (2.4 kB)
+Collecting watchfiles>=0.20 (from uvicorn[standard]<1,>=0.30->-r requirements.txt (line 8))
+  Using cached watchfiles-1.3.0-cp310-abi3-win_amd64.whl.metadata (5.0 kB)
+Collecting websockets>=13.0 (from uvicorn[standard]<1,>=0.30->-r requirements.txt (line 8))
+  Using cached websockets-17.4-cp311-cp311-win_amd64.whl.metadata (6.5 kB)
+Collecting annotated-types>=0.6.0 (from pydantic>=2.9.0->fastapi<1,>=0.115->-r requirements.txt (line 7))
+  Using cached annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.50.5 (from pydantic>=2.9.0->fastapi<1,>=0.115->-r requirements.txt (line 7))
+  Using cached pydantic_core-2.50.5-cp311-cp311-win_amd64.whl.metadata (6.7 kB)
+Using cached pandas-2.3.3-cp311-cp311-win_amd64.whl (11.3 MB)
+Using cached requests-2.34.2-py3-none-any.whl (73 kB)
+Using cached sqlalchemy-2.1.10-cp311-cp311-win_amd64.whl (2.5 MB)
+Using cached psycopg-3.3.11-py3-none-any.whl (229 kB)
+Using cached python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+Using cached pytest-8.4.2-py3-none-any.whl (365 kB)
+Using cached fastapi-0.168.4-py3-none-any.whl (165 kB)
+Using cached uvicorn-0.58.0-py3-none-any.whl (89 kB)
+Using cached psycopg_binary-3.3.11-cp311-cp311-win_amd64.whl (2.9 MB)
+Using cached annotated_doc-0.0.7-py3-none-any.whl (5.3 kB)
+Using cached anyio-4.16.0-py3-none-any.whl (134 kB)
+Using cached certifi-2026.11.20-py3-none-any.whl (127 kB)
+Using cached charset_normalizer-3.5.3-cp311-cp311-win_amd64.whl (212 kB)
+Using cached click-8.5.1-py3-none-any.whl (126 kB)
+Using cached colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Using cached h11-0.16.0-py3-none-any.whl (37 kB)
+Using cached httptools-0.9.0-cp311-cp311-win_amd64.whl (92 kB)
+Using cached idna-3.22-py3-none-any.whl (70 kB)
+Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Using cached numpy-2.4.6-cp311-cp311-win_amd64.whl (12.6 MB)
+Using cached opentelemetry_api-1.46.2-py3-none-any.whl (66 kB)
+Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+Using cached pydantic-2.14.4-py3-none-any.whl (494 kB)
+Using cached pydantic_core-2.50.5-cp311-cp311-win_amd64.whl (2.3 MB)
+Using cached pygments-2.21.1-py3-none-any.whl (1.3 MB)
+Using cached python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Using cached pytz-2026.6-py2.py3-none-any.whl (506 kB)
+Using cached pyyaml-6.0.5-cp311-cp311-win_amd64.whl (162 kB)
+Using cached starlette-1.11.2-py3-none-any.whl (81 kB)
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Using cached typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Using cached urllib3-2.8.1-py3-none-any.whl (137 kB)
+Using cached watchfiles-1.3.0-cp310-abi3-win_amd64.whl (290 kB)
+Using cached websockets-17.4-cp311-cp311-win_amd64.whl (219 kB)
+Using cached annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Installing collected packages: pytz, websockets, urllib3, tzdata, typing-extensions, pyyaml, python-dotenv, pygments, psycopg-binary, pluggy, packaging, numpy, iniconfig, idna, httptools, h11, colorama, click, charset_normalizer, certifi, annotated-types, annotated-doc, uvicorn, typing-inspection, SQLAlchemy, requests, python-dateutil, pytest, pydantic-core, psycopg, opentelemetry-api, anyio, watchfiles, starlette, pydantic, pandas, fastapi
+Successfully installed SQLAlchemy-2.1.10 annotated-doc-0.0.7 annotated-types-0.8.0 anyio-4.16.0 certifi-2026.11.20 charset_normalizer-3.5.3 click-8.5.1 colorama-0.4.6 fastapi-0.168.4 h11-0.16.0 httptools-0.9.0 idna-3.22 iniconfig-2.3.1 numpy-2.4.6 opentelemetry-api-1.46.2 packaging-26.4 pandas-2.3.3 pluggy-1.7.0 psycopg-3.3.11 psycopg-binary-3.3.11 pydantic-2.14.4 pydantic-core-2.50.5 pygments-2.21.1 pytest-8.4.2 python-dateutil-4.0.0 python-dotenv-1.2.4 pytz-2026.6 pyyaml-6.0.5 requests-2.34.2 starlette-1.11.2 typing-extensions-4.16.0 typing-inspection-0.4.5 tzdata-2026.6 urllib3-2.8.1 uvicorn-0.58.0 watchfiles-1.3.0 websockets-17.4
+
+[notice] A new release of pip is available: 24.0 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
+No broken requirements found.
+Package            Version
+------------------ ----------
+annotated-doc      0.0.7
+annotated-types    0.8.0
+anyio              4.16.0
+certifi            2026.11.20
+charset-normalizer 3.5.3
+click              8.5.1
+colorama           0.4.6
+fastapi            0.168.4
+h11                0.16.0
+httptools          0.9.0
+idna               3.22
+iniconfig          2.3.1
+numpy              2.4.6
+opentelemetry-api  1.46.2
+packaging          26.4
+pandas             2.3.3
+pip                24.0
+pluggy             1.7.0
+psycopg            3.3.11
+psycopg-binary     3.3.11
+pydantic           2.14.4
+pydantic_core      2.50.5
+Pygments           2.21.1
+pytest             8.4.2
+python-dateutil    4.0.0
+python-dotenv      1.2.4
+pytz               2026.6
+PyYAML             6.0.5
+requests           2.34.2
+setuptools         65.5.0
+SQLAlchemy         2.1.10
+starlette          1.11.2
+typing_extensions  4.16.0
+typing-inspection  0.4.5
+tzdata             2026.6
+urllib3            2.8.1
+uvicorn            0.58.0
+watchfiles         1.3.0
+websockets         17.4
+
+[notice] A new release of pip is available: 24.0 -> 26.3.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
