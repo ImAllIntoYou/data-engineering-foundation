@@ -21,7 +21,7 @@ class Settings:
 
     database_url: str = _env(
         "DATABASE_URL",
-        "postgresql+psycopg://de_user:de_password@localhost:5432/ecommerce",
+        "postgresql+psycopg://de_user:de_password@localhost:5433/ecommerce",
     )
     api_url: str = _env("MOCK_API_URL", "http://localhost:8000")
     api_key: str = _env("MOCK_API_KEY", "training-key")

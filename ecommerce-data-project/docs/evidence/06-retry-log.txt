@@ -1,0 +1,8 @@
+2026-12-28 17:48:52,646 INFO api_client: Start fetching all pages of orders
+2026-12-28 17:48:53,943 INFO api_client: Fetched orders page 1: 100 records
+2026-12-28 17:48:54,032 INFO api_client: Fetched orders page 2: 100 records
+2026-12-28 17:48:54,293 INFO api_client: Fetched orders page 3: 100 records
+2026-12-28 17:48:54,488 INFO api_client: Fetched orders page 4: 100 records
+2026-12-28 17:48:55,091 INFO api_client: Fetched orders page 5: 100 records
+2026-12-28 17:48:55,722 INFO api_client: Fetched orders page 6: 100 records
+2026-12-28 17:48:55,732 INFO api_client: SUCCESS: 600 records from orders
