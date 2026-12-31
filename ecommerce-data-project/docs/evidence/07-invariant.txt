@@ -1,0 +1,5 @@
+customers: 40 = 37 + 3 OK
+products: 30 = 28 + 2 OK
+orders: 100 = 97 + 3 OK
+order_items: 220 = 216 + 4 OK
+payments: 90 = 86 + 4 OK

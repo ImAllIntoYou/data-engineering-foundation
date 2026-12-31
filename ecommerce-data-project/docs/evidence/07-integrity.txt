@@ -1,0 +1,14 @@
+
+=== products: 30 rows, 29 valid, 1 rejected ===
+products id=PRD000002 category_id=CAT999 NOT FOUND (FK_CATEGORY_NOT_FOUND)
+
+=== orders: 100 rows, 99 valid, 1 rejected ===
+orders id=ORD005001 customer_id=CUS999999 NOT FOUND (FK_CUSTOMER_NOT_FOUND)
+
+=== order_items: 220 rows, 218 valid, 2 rejected ===
+order_items id=ITM00012719 product_id=PRD999999 NOT FOUND (FK_PRODUCT_NOT_FOUND)
+order_items id=ITM00012721 order_id=ORD999999 NOT FOUND (FK_ORDER_NOT_FOUND)
+
+=== payments: 90 rows, 88 valid, 2 rejected ===
+payments id=PAY004518 order_id=ORD999999 NOT FOUND (FK_ORDER_NOT_FOUND)
+payments id=PAY004521 order_id=ORD005005 payment_date=2025-01-01T00:00:00+07:00 (PAYMENT_BEFORE_ORDER)

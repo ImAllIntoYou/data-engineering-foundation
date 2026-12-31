@@ -1,0 +1,31 @@
+Đang đọc từ: D:\DE Study\labs\ecommerce-data-project\data\dirty\day_2026-07-02
+Các file có trong đó: ['customers_daily.csv', 'orders_daily.csv', 'order_items_daily.csv', 'payments_daily.json', 'products_daily.csv']
+
+=== customers: 40 dòng ===
+Số ô thiếu theo cột: {'full_name': 1}
+Điểm trung bình: 99.38
+Số dòng dưới 100 điểm: 1
+  customer_id full_name                 email       phone       city customer_segment  status source_system                 created_at                 updated_at missing_fields invalid_fields  quality_score
+3   CUS000004       NaN  user0004@example.com  0922058255  Hai Phong             Gold  active    daily_file  2025-03-22T23:35:00+07:00  2026-07-01T08:04:00+07:00      full_name                          75.0
+
+=== products: 30 dòng ===
+Số ô thiếu theo cột: {}
+Điểm trung bình: 100.0
+Số dòng dưới 100 điểm: 0
+
+=== orders: 100 dòng ===
+Số ô thiếu theo cột: {}
+Điểm trung bình: 99.8
+Số dòng dưới 100 điểm: 1
+    order_id customer_id order_date     status shipping_city     channel  order_total  source_system                 created_at                 updated_at missing_fields invalid_fields  quality_score
+4  ORD005005   CUS000522   bad-date  completed           Hue  mobile_app  13172000.00  ecommerce_api  2026-07-01T08:59:00+07:00  2026-07-01T11:10:00+07:00                    order_date           80.0
+
+=== order_items: 220 dòng ===
+Số ô thiếu theo cột: {}
+Điểm trung bình: 100.0
+Số dòng dưới 100 điểm: 0
+
+=== payments: 90 dòng ===
+Số ô thiếu theo cột: {}
+Điểm trung bình: 100.0
+Số dòng dưới 100 điểm: 0

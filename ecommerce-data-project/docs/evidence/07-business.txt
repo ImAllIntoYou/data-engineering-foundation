@@ -1,0 +1,27 @@
+
+=== customers: 40 rows, 38 valid, 2 rejected ===
+INVALID_EMAIL: 1
+INVALID_STATUS: 1
+
+=== products: 30 rows, 29 valid, 1 rejected ===
+NEGATIVE_PRICE: 1
+
+=== orders: 100 rows, 99 valid, 1 rejected ===
+INVALID_STATUS: 1
+
+=== order_items: 220 rows, 218 valid, 2 rejected ===
+NON_POSITIVE_QUANTITY: 1
+NEGATIVE_DISCOUNT: 1
+
+=== payments: 90 rows, 88 valid, 2 rejected ===
+INVALID_PAYMENT_STATUS: 1
+NEGATIVE_AMOUNT: 1
+
+=== TOTAL violations per rule ===
+INVALID_STATUS: 2
+INVALID_EMAIL: 1
+NEGATIVE_PRICE: 1
+NON_POSITIVE_QUANTITY: 1
+NEGATIVE_DISCOUNT: 1
+INVALID_PAYMENT_STATUS: 1
+NEGATIVE_AMOUNT: 1
